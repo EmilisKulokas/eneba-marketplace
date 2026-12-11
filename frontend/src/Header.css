@@ -1,0 +1,268 @@
+.market-header {
+  background-color: #351080;
+  color: white;
+  border-bottom: 1px solid #7950ce;
+}
+
+/* Main navigation */
+
+.market-header-main {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 22px 20px;
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+/* Brand */
+
+.brand-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: white;
+  text-decoration: none;
+  font-size: 38px;
+  font-weight: 900;
+  letter-spacing: -2px;
+  flex-shrink: 0;
+}
+
+.brand-symbol {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  transform: rotate(-12deg);
+}
+
+.brand-symbol span {
+  border-radius: 50%;
+}
+
+.brand-symbol span:nth-child(1) {
+  background-color: #ffdf4f;
+}
+
+.brand-symbol span:nth-child(2) {
+  background-color: #58e8ae;
+}
+
+.brand-symbol span:nth-child(3) {
+  background-color: #ff779b;
+}
+
+.brand-symbol span:nth-child(4) {
+  background-color: #ae8aff;
+}
+
+/* Global search */
+
+.global-search {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  min-width: 0;
+  gap: 15px;
+  padding: 0 16px;
+  background-color: #29105e;
+  border: 1px solid #9370db;
+  border-radius: 5px;
+  min-height: 52px;
+}
+
+.global-search:focus-within {
+  border-color: #ffdf4f;
+}
+
+.global-search svg {
+  flex-shrink: 0;
+  color: #ded5f5;
+}
+
+.global-search input {
+  width: 100%;
+  min-width: 0;
+  padding: 15px 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: white;
+  font-size: 16px;
+}
+
+.global-search input::placeholder {
+  color: #c9b9e8;
+}
+
+/* Account and cart actions */
+
+.market-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.header-action {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  color: white;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: bold;
+  white-space: nowrap;
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.header-action:hover {
+  color: #ffdf4f;
+}
+
+.account-name {
+  cursor: default;
+  max-width: 130px;
+}
+
+.account-name span {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Cart quantity */
+
+.cart-icon-wrapper {
+  position: relative;
+  display: flex;
+}
+
+.cart-counter {
+  position: absolute;
+  top: -9px;
+  right: -12px;
+  background-color: #ffdf4f;
+  color: #29105e;
+  border-radius: 20px;
+  min-width: 19px;
+  padding: 3px 5px;
+  text-align: center;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+/* Category navigation */
+
+.market-navigation {
+  background-color: #29105e;
+  border-top: 1px solid #7950ce;
+}
+
+.market-navigation-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  overflow-x: auto;
+}
+
+.market-navigation a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 16px 0;
+  color: #ded5f5;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+  white-space: nowrap;
+  border-bottom: 3px solid transparent;
+}
+
+.market-navigation a:hover,
+.market-navigation a.active {
+  color: #ffdf4f;
+  border-bottom-color: #ffdf4f;
+}
+
+.market-navigation svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* Keyboard accessibility */
+
+.market-header a:focus-visible,
+.market-header button:focus-visible {
+  outline: 2px solid #ffdf4f;
+  outline-offset: 5px;
+}
+
+/* Responsive design */
+
+@media (max-width: 900px) {
+
+  .market-header-main {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .global-search {
+    flex-basis: 100%;
+    order: 3;
+  }
+
+  .market-header-actions {
+    margin-left: auto;
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  .market-header-main {
+    padding: 15px;
+    gap: 15px;
+  }
+
+  .brand-logo {
+    font-size: 30px;
+  }
+
+  .brand-symbol {
+    width: 28px;
+    height: 28px;
+  }
+
+  .market-header-actions {
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .header-action {
+    font-size: 11px;
+  }
+
+  .header-action svg {
+    width: 21px;
+    height: 21px;
+  }
+
+  .account-name {
+    display: none;
+  }
+
+  .market-navigation-content {
+    gap: 23px;
+    padding: 0 15px;
+  }
+
+}

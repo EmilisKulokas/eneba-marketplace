@@ -1,0 +1,25 @@
+.stock-status {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.in-stock {
+  color: #58e8ae;
+}
+
+.out-of-stock {
+  color: #ff8999;
+}
+
+.seller-stock {
+  margin-top: 12px;
+}
+
+.sold-out-offer {
+  opacity: 0.75;
+}
+
+.sold-out-offer .seller-price {
+  color: #c9b9e8;
+}

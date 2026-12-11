@@ -1,0 +1,38 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Backend dependencies
+/backend/vendor/
+
+# Laravel generated files
+/backend/storage/logs/*.log
+/backend/storage/*.key
+/backend/bootstrap/cache/*.php
+/backend/public/build/
+/backend/public/storage
+/backend/.phpunit.result.cache
+/backend/.phpunit.cache/
+
+# Frontend dependencies
+/frontend/node_modules/
+/frontend/dist/
+/frontend/dist-ssr/
+*.local
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Database backups
+*.sql
+*.dump
+*.backup

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 64 64">
+
+  <rect width="64" height="64"
+        rx="14" fill="#351080"/>
+
+  <g transform="rotate(-12 32 32)">
+    <circle cx="23" cy="23" r="10" fill="#ffdf4f"/>
+    <circle cx="41" cy="23" r="10" fill="#58e8ae"/>
+    <circle cx="23" cy="41" r="10" fill="#ff779b"/>
+    <circle cx="41" cy="41" r="10" fill="#ae8aff"/>
+  </g>
+
+</svg>

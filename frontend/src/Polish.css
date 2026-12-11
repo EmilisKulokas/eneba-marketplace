@@ -1,0 +1,107 @@
+body {
+  background: linear-gradient(
+    180deg,
+    #4618ac 0%,
+    #381487 55%,
+    #29105e 100%
+  );
+
+  background-attachment: fixed;
+}
+
+/* Product cards */
+
+.product-card {
+  border-radius: 8px;
+  border-color: #7950ce;
+  box-shadow: 0 4px 12px #00000020;
+
+  transition:
+    transform 0.25s,
+    border-color 0.25s,
+    box-shadow 0.25s;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  border-color: #ffdf4f;
+  box-shadow: 0 12px 25px #00000050;
+}
+
+.product-image {
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  background-color: #180b3d;
+}
+
+.product-info {
+  padding: 16px;
+}
+
+.product-info h2 {
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.product-info .platform {
+  font-size: 11px;
+  letter-spacing: 0.8px;
+}
+
+.product-info .region {
+  font-size: 11px;
+  letter-spacing: 0.5px;
+}
+
+.price {
+  font-size: 26px;
+  letter-spacing: -0.5px;
+}
+
+/* Consistent panel styling */
+
+.filters,
+.purchase-panel,
+.activation-info,
+.seller-offer,
+.cart-item,
+.order-summary,
+.checkout-panel,
+.order-card,
+.auth-card {
+  border-radius: 8px;
+}
+
+/* Buttons */
+
+.buy-button,
+.reset-button,
+.continue-shopping {
+  border-radius: 5px;
+  transition: background-color 0.2s;
+}
+
+/* Keyboard accessibility */
+
+a:focus-visible,
+button:focus-visible,
+select:focus-visible,
+input:focus-visible {
+  outline: 2px solid #ffdf4f;
+  outline-offset: 3px;
+}
+
+::selection {
+  background-color: #ffdf4f;
+  color: #29105e;
+}
+
+@media (max-width: 600px) {
+  .product-info {
+    padding: 12px;
+  }
+
+  .price {
+    font-size: 22px;
+  }
+}
