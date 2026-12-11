@@ -5,6 +5,15 @@ A full-stack digital gaming marketplace developed for the Eneba Software Enginee
 
 The application allows customers to discover games, compare seller offers, purchase digital keys through simulated payments and manage their order history.
 
+
+## Live Demo
+
+[Launch Eneba Marketplace Demo](https://eneba-marketplace-production.up.railway.app)
+
+The application is deployed on Railway using Docker,
+Apache and PostgreSQL.
+
+
 ## Features
 
 ### Marketplace
@@ -311,10 +320,14 @@ AI assistance was used throughout development for planning, implementation, debu
 
 The complete AI conversation history is provided separately as part of the internship assignment submission.
 
+
 ## Disclaimer
 
-This is an educational internship assignment project and is not affiliated with the official Eneba marketplace.
+This is an unofficial, non-commercial demonstration
+developed for the Eneba Software Engineering Internship assignment.
 
-All seller information, prices, payments and digital keys are simulated.
+All seller offers, payments and digital keys are simulated.
+No real payments are processed.
 
-Third-party game names and artwork belong to their respective owners.
+Game artwork and trademarks belong to their respective owners.
+
